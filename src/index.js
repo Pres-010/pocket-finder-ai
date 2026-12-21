@@ -8,6 +8,7 @@ import productsRouter from './routes/products.js';
 import promptsRouter from './routes/prompts.js';
 
 const app = express();
+app.set('trust proxy', 1);
 const allowedOrigins = [
   'http://localhost:5173',
   process.env.CLIENT_ORIGIN
